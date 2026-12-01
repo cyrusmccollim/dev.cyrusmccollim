@@ -1,178 +1,222 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cyrus McCollim</title>
-  <meta name="description" content="Computer science student with a passion for data, design, and software.">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Computer science student in Baltimore building mobile applications, networked systems, and developer tools.">
+  <meta name="theme-color" content="#09090b">
   <meta name="author" content="Cyrus McCollim">
-  
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&display=swap" rel="stylesheet">
-  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
   <div class="layout">
 
-    <main style="display: flex; flex-direction: column; gap: 64px;">
-      
-      <section class="hero">
-        <img src="./files/profile.png" alt="Cyrus McCollim" class="avatar">
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Primary">
+        <a href="https://github.com/cyrusmccollim" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/cyrusmccollim" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="./files/Resume%20-%20Cyrus%20McCollim.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+      </nav>
+    </header>
 
-        <!--
-        <div class="status-badge">
-          <div class="status-dot"></div>
-          Open to work
+    <main>
+
+      <section class="hero">
+        <div class="hero-identity">
+          <img src="./files/profile.png" alt="Cyrus McCollim" class="avatar">
+          <div class="hero-meta">
+            <h1>Cyrus McCollim</h1>
+            <span class="hero-role">Baltimore, MD</span>
+          </div>
         </div>
-        -->
-        
-        <h1>I'm <span class="highlight">Cyrus,</span></h1>
-        
-        <p class="hero-desc">
-          A computer science student based in Baltimore, MD. <br>
-          I'm interested in data, design, and software.
-        </p>
-        
+
         <div class="actions">
-          <a href="#" onclick="event.preventDefault(); navigator.clipboard.writeText('dev@cyrusmccollim.com'); const span = this.querySelector('span'); span.innerText = 'Copied!'; setTimeout(() => span.innerText = 'Email', 2000);" class="btn btn-primary">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-            <span>Email</span>
-          </a>
-          <a href="./files/Resume%20-%20Cyrus%20McCollim.pdf" target="_blank" class="btn btn-secondary">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+          <a href="./files/Resume%20-%20Cyrus%20McCollim.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
             Resume
           </a>
+          <button type="button" class="btn btn-primary" data-copy-email>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            <span data-copy-label>Email</span>
+          </button>
         </div>
       </section>
 
-      <section>
-        <h2 class="section-title">About</h2>
-        <p class="about-text">
-          My technical experience ranges from low-level programming and robotics to application development. Ultimately, I enjoy working on software that's technically interesting, feels great in the user's hands, and serves a useful purpose.
-        </p>
-        <p class="about-text" style="margin-top: 8px;">
-          When I'm not writing code, I spend my time composing piano and orchestral music. You can have a listen to that <a href="https://music.cyrusmccollim.com" target="_blank">here</a>.
-        </p>
+      <section aria-labelledby="about-heading">
+        <div class="section-header">
+          <h2 id="about-heading" class="section-title">About</h2>
+        </div>
+        <div class="about-content">
+          <p class="about-text">
+            I&apos;m a computer science student interested in data, design, and software. My technical experience ranges from low-level programming and robotics to application development. Ultimately, I enjoy working on software that&apos;s technically interesting, feels great in the user&apos;s hands, and serves a useful purpose. When I&apos;m not writing code, I spend my time composing piano and orchestral music. You can have a listen to that <a href="https://music.cyrusmccollim.com" target="_blank" rel="noopener noreferrer" class="inline-link">here</a>.
+          </p>
+        </div>
       </section>
 
-      <section>
-        <h2 class="section-title">Projects</h2>
-        <p class="section-subtitle">A selection of recent projects I'm proud of:</p>
-        
+      <section aria-labelledby="experience-heading">
+        <div class="section-header">
+          <h2 id="experience-heading" class="section-title">Experience</h2>
+        </div>
+
+        <div class="edu-item">
+          <div class="edu-header">
+            <span class="edu-school">Software Engineer Intern</span>
+            <span class="edu-date">King of Prussia, PA</span>
+          </div>
+          <div class="edu-header">
+            <span class="edu-degree">Fiserv</span>
+            <span class="edu-date">Summer 2026</span>
+          </div>
+          <ul class="entry-bullets">
+            <li>Built an admin tool to mass update merchant records, halving manual processing time.</li>
+            <li>Helped launch a Java Spring REST service for centralized bank identification data.</li>
+            <li>Modernized a payment processor emulator to improve reliability and support complex QA testing.</li>
+          </ul>
+          <span class="card-meta">Java Spring<span class="dot-sep" aria-hidden="true">&middot;</span>MySQL<span class="dot-sep" aria-hidden="true">&middot;</span>JavaScript</span>
+        </div>
+      </section>
+
+      <section aria-labelledby="projects-heading">
+        <div class="section-header">
+          <h2 id="projects-heading" class="section-title">Personal Projects</h2>
+        </div>
+
         <div class="projects-grid">
-          
-          <a href="https://github.com/cyrusmccollim/OrganicReader" target="_blank" class="card col-span-2 organic-card">
+
+          <a href="https://github.com/cyrusmccollim/OrganicReader" target="_blank" rel="noopener noreferrer" class="card organic-card">
             <div class="organic-content">
               <div class="card-header">
                 <span class="card-title">OrganicReader</span>
-                <!-- 
-                  <span class="tag tag-active">Active</span> 
-                -->
+                <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
               </div>
-              <p class="card-desc">A mobile reading app that turns documents into natural speech. Built with React Native, fully offline, no subscriptions or distractions.</p>
-              <div class="tags-row">
-                <span class="tag">React Native</span>
-                <span class="tag">ML Kit</span>
-                <span class="tag">ONNX</span>
-              </div>
+              <p class="card-desc">
+                A mobile reading app that turns documents into natural speech. Built with React Native, fully offline, no subscriptions or distractions.
+              </p>
+              <span class="card-meta">React Native<span class="dot-sep" aria-hidden="true">&middot;</span>ML Kit<span class="dot-sep" aria-hidden="true">&middot;</span>ONNX</span>
             </div>
             <div class="organic-images">
               <img src="files/OrganicReader/Home.png" alt="OrganicReader Interface" class="organic-img">
             </div>
           </a>
 
-          <a href="https://github.com/cyrusmccollim/SimplePOS" target="_blank" class="card">
+          <a href="https://github.com/cyrusmccollim/SimplePOS" target="_blank" rel="noopener noreferrer" class="card">
             <div class="card-header">
               <span class="card-title">SimplePOS</span>
+              <svg class="card-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
             </div>
-            <p class="card-desc">A retail point-of-sale application built with pure Java Swing and an embedded database.</p>
-            <div class="tags-row">
-              <span class="tag">Java Swing</span>
-              <span class="tag">SQLite</span>
-            </div>
+            <p class="card-desc">
+              A retail point-of-sale application built with pure Java Swing and an embedded database.
+            </p>
+            <span class="card-meta">Java Swing<span class="dot-sep" aria-hidden="true">&middot;</span>SQLite</span>
           </a>
 
           <div class="card">
             <div class="card-header">
               <span class="card-title">HTTP Proxy Server</span>
             </div>
-            <p class="card-desc">HTTP1.1 caching proxy in C using TCP sockets that intercepts browser traffic and serves cached responses.</p>
-            <div class="tags-row">
-              <span class="tag">C</span>
-              <span class="tag">Web Sockets</span>
-              <span class="tag">Networking</span>
-            </div>
+            <p class="card-desc">
+              HTTP1.1 caching proxy in C using TCP sockets that intercepts browser traffic and serves cached responses.
+            </p>
+            <span class="card-meta">C<span class="dot-sep" aria-hidden="true">&middot;</span>TCP Sockets<span class="dot-sep" aria-hidden="true">&middot;</span>Networking</span>
+          </div>
+
+        </div>
+      </section>
+
+      <section aria-labelledby="education-heading">
+        <div class="section-header">
+          <h2 id="education-heading" class="section-title">Education</h2>
+        </div>
+
+        <div class="edu-item">
+          <div class="edu-header">
+            <span class="edu-school">Loyola University Maryland</span>
+            <span class="edu-date">Class of 2027</span>
+          </div>
+          <span class="edu-degree">Bachelor of Science in Computer Science</span>
+          <ul class="entry-bullets">
+            <li>Robotics Club</li>
+            <li>Competitive Programming</li>
+            <li>Hyman Science Scholars</li>
+          </ul>
+        </div>
+      </section>
+
+      <section aria-labelledby="stack-heading">
+        <div class="section-header">
+          <h2 id="stack-heading" class="section-title">Technical Stack</h2>
+        </div>
+
+        <div class="stack-list">
+          <div class="stack-row">
+            <span class="stack-label">Languages</span>
+            <span class="stack-items">Java, Python, C/C++, TypeScript, JavaScript, SQL</span>
+          </div>
+          <div class="stack-row">
+            <span class="stack-label">Frameworks</span>
+            <span class="stack-items">React, React Native, Spring, Spring Boot, Thymeleaf</span>
+          </div>
+          <div class="stack-row">
+            <span class="stack-label">Tools &amp; Systems</span>
+            <span class="stack-items">Git, Linux, SQLite, Figma</span>
           </div>
         </div>
-      </section>
-
-      <section>
-        <h2 class="section-title">Education</h2>
-      
-        <div class="list-item">
-          <div class="list-header">
-            <span class="list-title">Bachelor of Science in Computer Science</span>
-            <span class="list-date">Class of 2027</span>
-          </div>
-          <span class="list-company">Loyola University Maryland</span>
-          <p class="list-desc">Involved in Robotics Club, Competitive Programming, and Hyman Science Scholars.</p>
-        </div>
-      </section>
-
-      <section>
-        <h2 class="section-title">Tools & Technologies</h2>
-        <div class="tags-row" style="gap: 10px;">
-          <span class="tag">Java</span>
-          <span class="tag">Python</span>
-          <span class="tag">C/C++</span>
-          <span class="tag">JavaScript</span>
-          <span class="tag">TypeScript</span>
-          <span class="tag">Spring</span>
-          <span class="tag">Spring Boot</span>
-          <span class="tag">Thymeleaf</span>
-          <span class="tag">React</span>
-          <span class="tag">React Native</span>
-          <span class="tag">SQL</span>
-          <span class="tag">Git</span>
-          <span class="tag">Linux</span>
-          <span class="tag">Figma</span>
-        </div>
-      </section>
-
-      <section>
-        <h2 class="section-title">Find me on</h2>
-        <div class="socials">
-          <a href="https://github.com/cyrusmccollim" target="_blank" class="social-btn">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.161 22 16.418 22 12c0-5.523-4.477-10-10-10z"></path></svg>
-            GitHub
-          </a>
-          <a href="https://www.linkedin.com/in/cyrusmccollim" target="_blank" class="social-btn">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>
-            LinkedIn
-          </a>
-        </div>
-      </section>
-
-      <section>
-        <h2 class="section-title">Contact</h2>
-        <a href="#" class="contact-email" onclick="event.preventDefault(); navigator.clipboard.writeText('dev@cyrusmccollim.com'); const el = this; el.textContent = 'Copied!'; setTimeout(() => el.textContent = 'dev@cyrusmccollim.com', 2000);">dev@cyrusmccollim.com</a>
       </section>
 
     </main>
 
     <footer>
       <span>&copy; 2026 Cyrus McCollim</span>
-      <span>Based in Baltimore, MD</span>
+      <div class="footer-links">
+        <button type="button" class="footer-copy-btn" data-copy-email>
+          <span data-copy-label>Email</span>
+        </button>
+        <a href="https://github.com/cyrusmccollim" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/cyrusmccollim" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
     </footer>
 
   </div>
 
   <script>
+    const EMAIL = 'hello@cyrusmccollim.com';
+
+    document.querySelectorAll('[data-copy-email]').forEach((btn) => {
+      const label = btn.querySelector('[data-copy-label]');
+      const defaultText = label.textContent;
+      let timer;
+
+      btn.addEventListener('click', () => {
+        navigator.clipboard.writeText(EMAIL);
+        label.textContent = 'Copied!';
+        clearTimeout(timer);
+        timer = setTimeout(() => {
+          label.textContent = defaultText;
+        }, 2000);
+      });
+    });
+
     const images = [
       'files/OrganicReader/Home.png',
       'files/OrganicReader/Library.png',
@@ -180,20 +224,18 @@
       'files/OrganicReader/Settings.png',
       'files/OrganicReader/Voices.png'
     ];
-    
+
     let currentImgIndex = 0;
     const container = document.querySelector('.organic-images');
-    
-    let activeImg = container.querySelector('.organic-img');
-    
+    const activeImg = container.querySelector('.organic-img');
+
     const bufferImg = document.createElement('img');
     bufferImg.className = 'organic-img buffer';
-    bufferImg.alt = "OrganicReader App Interface";
+    bufferImg.alt = 'OrganicReader App Interface';
     container.appendChild(bufferImg);
 
     function rotateImage() {
       const nextIndex = (currentImgIndex + 1) % images.length;
-      
       bufferImg.src = images[nextIndex];
 
       bufferImg.onload = () => {
@@ -205,7 +247,7 @@
           activeImg.style.opacity = '1';
           bufferImg.style.opacity = '0';
           currentImgIndex = nextIndex;
-        }, 500); 
+        }, 450);
       };
     }
 
